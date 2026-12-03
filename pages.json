@@ -1,0 +1,116 @@
+{
+  "pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "subPackages": [{
+    "root": "subpkg",
+    "pages": [{
+        "path": "shopInfo/index",
+        "style": {
+          "navigationBarTitleText": "门店详情"
+        }
+      },
+      {
+        "path": "nextShop/index",
+        "style": {
+          "navigationBarTitleText": "附近门店",
+          "navigationBarBackgroundColor": "#FFFFFF"
+        }
+      },
+      {
+        "path": "orderInfo/index",
+        "style": {
+          "navigationBarTitleText": "订单详情"
+        }
+      },
+      {
+        "path": "feedback/index",
+        "style": {
+          "navigationBarTitleText": "问题反馈",
+           "navigationBarBackgroundColor": "#FFFFFF"
+        }
+      },
+      {
+        "path": "personalCenter/index",
+        "style": {
+          "navigationStyle": "custom"
+        }
+      },
+      {
+        "path": "deposit/index",
+        "style": {
+          "navigationBarTitleText": "我的押金",
+          "navigationBarBackgroundColor": "#C8E3F7"
+        }
+      },
+      {
+        "path": "payDeposit/index",
+        "style": {
+          "navigationBarTitleText": "充值",
+           "navigationBarBackgroundColor": "#FFFFFF"
+        }
+      },
+      {
+        "path": "myOrder/index",
+        "style": {
+          "navigationBarTitleText": "我的订单",
+          "navigationBarBackgroundColor": "#FFFFFF"
+        }
+      },
+      {
+        "path": "powerbankInfo/index",
+        "style": {
+          "navigationStyle": "custom"
+        }
+      },
+      {
+        "path": "coupon/index",
+        "style": {
+          "navigationBarTitleText": "我的优惠券"
+        }
+      },
+      {
+        "path": "cooperation/index",
+        "style": {
+          "navigationBarTitleText": "合作加盟"
+        }
+      }
+    ]
+  }],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "usingComponents": {
+      "van-button": "/wxcomponents/vant/button/index",
+      "van-dialog": "/wxcomponents/vant/dialog/index",
+      "van-icon": "/wxcomponents/vant/icon/index",
+      "van-row": "/wxcomponents/vant/row/index",
+      "van-col": "/wxcomponents/vant/col/index",
+      "van-toast": "/wxcomponents/vant/toast/index",
+      "van-tab": "/wxcomponents/vant/tab/index",
+      "van-tabs": "/wxcomponents/vant/tabs/index",
+      "van-cell": "/wxcomponents/vant/cell/index",
+      "van-cell-group": "/wxcomponents/vant/cell-group/index",
+      "van-field": "/wxcomponents/vant/field/index",
+      "van-uploader": "/wxcomponents/vant/uploader/index",
+      "van-action-sheet": "/wxcomponents/vant/action-sheet/index"
+    }
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "condition": { //模式配置，仅开发期间生效
+    "current": 0, //当前激活的模式(list 的索引项)
+    "list": [{
+      "name": "", //模式名称
+      "path": "", //启动页面，必选
+      "query": "" //启动参数，在页面的onLoad函数里面得到
+    }]
+  }
+}

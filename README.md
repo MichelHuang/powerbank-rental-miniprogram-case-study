@@ -1,7 +1,7 @@
-# Power Bank Rental – WeChat Mini Program (Case Study)
+# Power Bank Rental – WeChat Mini Program
 
-> **Production app, 2024. The service has since been discontinued.**
-> This repository is a case study only. The source code belongs to the client and is not published here.
+> **Production app, 2024. The service and its back end have since been discontinued.**
+> This is the front-end source code. In this public copy the WeChat Pay calls are commented out, and the AppID and map key are replaced with placeholders.
 
 A WeChat Mini Program for a shared power-bank rental brand (HOMGENERAL / 豪门将军) in Shanghai. Users find nearby charging stations on a map, scan a station's QR code to rent a power bank, pay a deposit through **WeChat Pay**, and are charged by usage time when they return it.
 
@@ -74,3 +74,22 @@ async payDeposit() {
 - **Map-heavy UIs in Mini Programs.** I handled location permission edge cases (the user denies, then re-grants) and reloaded nearby stations when the map moves.
 - **State across a multi-step flow.** Login, deposit check, payment, rental and return all span several pages, so I kept the shared state in Vuex.
 - **Shipping on WeChat.** I handled subpackages, Mini Program review, and testing on real devices.
+
+## Project structure
+
+```
+pages/index/     # map home: nearby stations, scan to rent, unfinished-order banner
+subpkg/          # subpackage: station detail, orders, deposit, pay deposit, coupons,
+                 # user center, feedback, partner sign-up, power-bank info
+api/             # REST wrappers: login, user, shop, order / deposit
+store/           # Vuex (user, token)
+component/       # map marker dialog, coupon dialog, unfinished-order card
+utils/           # request wrapper, Tencent Maps SDK, storage
+wxcomponents/    # Vant Weapp
+```
+
+## Running locally
+
+1. Open the project in **HBuilderX**, then Run → Mini Program → WeChat DevTools.
+2. Replace `touristappid` in `manifest.json` / `project.config.json` with your own AppID, and `YOUR_QQMAP_KEY` with a Tencent Maps key.
+3. The original back end is offline, so API calls will fail. The UI, map and page flow can still be explored.
