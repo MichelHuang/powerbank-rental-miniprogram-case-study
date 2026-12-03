@@ -202,7 +202,6 @@
 
         if (hasToken()) {
           const data = await getCouponInfo(this.userInfo.userId)
-          console.log(data);
         }
       },
       // 自动登录
@@ -297,7 +296,6 @@
             }
           },
           fail: function(res) {
-            console.log(res);
           }
         });
       },
@@ -440,7 +438,6 @@
           return
         }
         const data = await hasDeposit({})
-        // console.log(data);
         // const roles = this.userInfo.roles.find(item => item.roleId)
         if (data.data) {
           uni.navigateTo({

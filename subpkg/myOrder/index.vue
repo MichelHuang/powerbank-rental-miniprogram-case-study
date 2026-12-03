@@ -89,7 +89,6 @@
         const {
           data
         } = await checkPersonalOrderList()
-        console.log(data);
       },
       getPaidState(data) {
         if (data === 1) {

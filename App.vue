@@ -4,16 +4,13 @@
   } from '@/utils/token.js'
   export default {
     onLaunch: function() {
-      // console.log('App Launch')
     },
     onShow: function() {
-      // console.log('App Show')
       wx.onAppRoute((res) => {
         // if (!hasToken()) this.autoLogin()
       })
     },
     onHide: function() {
-      // console.log('App Hide')
     },
     methods: {
       autoLogin() {

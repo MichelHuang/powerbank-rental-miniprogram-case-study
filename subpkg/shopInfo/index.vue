@@ -116,12 +116,10 @@
       scanCode() {
         uni.scanCode({
           success: (res) => {
-            console.log(res)
           }
         })
       },
       gotoThere() {
-        // console.log('locationInfo', this.locationInfo);
         const {
           address,
           titles,

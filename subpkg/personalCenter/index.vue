@@ -132,7 +132,6 @@
         this.avatarUrl = avatarUrl
       },
       onChooseName(e) {
-        console.log(e.detail.value);
       },
       getInitLogoHeight() {
         const that = this;

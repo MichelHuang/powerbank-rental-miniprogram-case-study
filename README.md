@@ -2,6 +2,7 @@
 
 > **Production app, 2024. The service and its back end have since been discontinued.**
 > This is the front-end source code. In this public copy the WeChat Pay calls are commented out, and the AppID and map key are replaced with placeholders.
+> Original development: April – June 2024, 58 commits in a private repository. It was moved here with a fresh history.
 
 A WeChat Mini Program for a shared power-bank rental brand (HOMGENERAL / 豪门将军) in Shanghai. Users find nearby charging stations on a map, scan a station's QR code to rent a power bank, pay a deposit through **WeChat Pay**, and are charged by usage time when they return it.
 

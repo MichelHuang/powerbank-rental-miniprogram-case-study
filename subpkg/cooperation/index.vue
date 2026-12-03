@@ -98,7 +98,6 @@
         const data = await getSmsCode(this.phone)
         if (data.code === 200) {
           this.codeId = data.data
-          // console.log(this.codeId);
           uni.showToast({
             title: '验证码已发送'
           })
@@ -120,7 +119,6 @@
           codeId: this.codeId,
           code: this.smsCode
         }
-        // console.log(obj);
         const data = await joinUs({
           ...obj
         })

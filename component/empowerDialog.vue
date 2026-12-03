@@ -71,14 +71,12 @@
         this.showSheet = false
       },
       async getPhoneNumber(e) {
-        console.log(e);
         uni.login({
           success: async (res) => {
             const data = await login({
               jsCode: res.code
             })
             if (data.code === 200) {
-              // console.log(e.detail.code);
               const phone = await getUserMobile({
                 jsCode: e.detail.code,
               }, data.token)
